@@ -1,0 +1,17 @@
+# 密钥与本地配置（真实密钥永不入库）
+.env
+
+# 运行产物：生成资产（mp4/png）、状态、账本、验收报告
+assets/
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE / 系统
+.trae/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
